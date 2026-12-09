@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>bicky_nani_021 | Tea & Ice Cream</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar">
+  <a class="brand" href="#home"><span class="brand-mark">☕</span><span>bicky_nani_021<small>TEA • TREATS • HAPPINESS</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="navLinks"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#booking" class="nav-book">Book Now</a></nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="paint-splash splash-one"></div><div class="paint-splash splash-two"></div>
+  <div class="hero-copy">
+    <span class="eyebrow">FRESHLY BREWED • MADE WITH LOVE</span>
+    <h1>Your daily dose<br>of <em>happiness.</em></h1>
+    <p>Strong chai, cool scoops, and little moments worth slowing down for. Welcome to bicky_nani_021.</p>
+    <div class="hero-actions"><a class="btn btn-yellow" href="#menu">Explore Menu <span>↗</span></a><a class="text-link" href="#booking">Reserve your order →</a></div>
+    <div class="hero-stats"><div><strong>8+</strong><span>Tea flavours</span></div><div><strong>6+</strong><span>Ice creams</span></div><div><strong>100%</strong><span>Good vibes</span></div></div>
+  </div>
+  <div class="hero-art"><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1000&q=85" alt="Fresh Indian chai in a glass"><div class="round-stamp">HOT TEA<br><b>HAPPY YOU</b><br>✦ SINCE TODAY ✦</div><div class="art-note">A little cup of comfort.</div></div>
+</section>
+<section class="ticker"><span>✦ GOOD TEA. GREAT MOOD. ✦</span><span>✦ SCOOP UP SOME JOY. ✦</span><span>✦ GOOD TEA. GREAT MOOD. ✦</span></section>
+<section class="section menu-section" id="menu">
+  <div class="section-heading"><div><span class="eyebrow">OUR CROWD FAVOURITES</span><h2>Made fresh.<br><em>Loved always.</em></h2></div><p>From spicy ginger chai to creamy ice cream, find your new favourite in every sip and scoop.</p></div>
+  <div class="filter-row"><button class="filter active" data-filter="all">All items</button><button class="filter" data-filter="tea">Tea</button><button class="filter" data-filter="icecream">Ice cream</button></div>
+  <div class="menu-grid" id="menuGrid">
+    <article class="menu-card" data-category="tea"><div class="card-image"><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=80" alt="Ginger tea"><span class="tag">BEST SELLER</span></div><div class="card-info"><div><h3>Ginger Tea</h3><p>Bold, warming and freshly brewed.</p></div><strong>₹60</strong></div><button class="add-btn" data-item="Ginger Tea" data-price="60">Book this <span>＋</span></button></article>
+    <article class="menu-card" data-category="tea"><div class="card-image"><img src="https://images.unsplash.com/photo-1563911892437-1f901d6d4f1f?auto=format&fit=crop&w=700&q=80" alt="Cardamom tea"></div><div class="card-info"><div><h3>Elaichi Tea</h3><p>Fragrant cardamom in every sip.</p></div><strong>₹50</strong></div><button class="add-btn" data-item="Elaichi Tea" data-price="50">Book this <span>＋</span></button></article>
+    <article class="menu-card" data-category="tea"><div class="card-image"><img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=700&q=80" alt="Masala chai"><span class="tag">SPECIAL</span></div><div class="card-info"><div><h3>Special Masala Tea</h3><p>Our signature blend of warming spices.</p></div><strong>₹100</strong></div><button class="add-btn" data-item="Special Masala Tea" data-price="100">Book this <span>＋</span></button></article>
+    <article class="menu-card" data-category="tea"><div class="card-image"><img src="https://images.unsplash.com/photo-1544787219-7f47ianz?auto=format&fit=crop&w=700&q=80" alt="Classic milk tea"></div><div class="card-info"><div><h3>Normal Milk Tea</h3><p>Classic, creamy everyday comfort.</p></div><strong>₹50</strong></div><button class="add-btn" data-item="Normal Milk Tea" data-price="50">Book this <span>＋</span></button></article>
+    <article class="menu-card" data-category="tea"><div class="card-image"><img src="https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?auto=format&fit=crop&w=700&q=80" alt="Lemon tea"></div><div class="card-info"><div><h3>Lemon Tea</h3><p>Light, refreshing and citrusy.</p></div><strong>₹70</strong></div><button class="add-btn" data-item="Lemon Tea" data-price="70">Book this <span>＋</span></button></article>
+    <article class="menu-card" data-category="tea"><div class="card-image"><img src="https://images.unsplash.com/photo-1577968897966-3d4325b36b61?auto=format&fit=crop&w=700&q=80" alt="Sulaimani tea"></div><div class="card-info"><div><h3>Sulaimani Tea</h3><p>Delicate black tea with a fresh finish.</p></div><strong>₹80</strong></div><button class="add-btn" data-item="Sulaimani Tea" data-price="80">Book this <span>＋</span></button></article>
+    <article class="menu-card" data-category="icecream"><div class="card-image"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80" alt="Vanilla ice cream"></div><div class="card-info"><div><h3>Vanilla Scoop</h3><p>Silky, smooth and timeless.</p></div><strong>₹70</strong></div><button class="add-btn" data-item="Vanilla Scoop" data-price="70">Book this <span>＋</span></button></article>
+    <article class="menu-card" data-category="icecream"><div class="card-image"><img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=700&q=80" alt="Chocolate ice cream"></div><div class="card-info"><div><h3>Chocolate Scoop</h3><p>Rich cocoa for chocolate lovers.</p></div><strong>₹90</strong></div><button class="add-btn" data-item="Chocolate Scoop" data-price="90">Book this <span>＋</span></button></article>
+    <article class="menu-card" data-category="icecream"><div class="card-image"><img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=700&q=80" alt="Strawberry ice cream"></div><div class="card-info"><div><h3>Strawberry Scoop</h3><p>Fruity, creamy summer favourite.</p></div><strong>₹80</strong></div><button class="add-btn" data-item="Strawberry Scoop" data-price="80">Book this <span>＋</span></button></article>
+  </div>
+</section>
+<section class="booking-section" id="booking"><div class="booking-copy"><span class="eyebrow">YOUR CHAI BREAK IS CALLING</span><h2>Book a sip.<br><em>Make a moment.</em></h2><p>Choose your favourite, tell us when you want it, and we'll get your order ready.</p><div class="booking-decoration">☕ <span>BREWED WITH LOVE</span></div></div>
+<form class="booking-form" id="bookingForm"><h3>Place your booking</h3><p class="form-sub">We'll prepare it fresh for you.</p>
+  <label for="customerName">Your name</label><input id="customerName" name="customerName" placeholder="Enter your name" required maxlength="80">
+  <label for="phone">Phone number</label><input id="phone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+  <label for="item">Choose your favourite</label><select id="item" name="item" required><option value="">Select an item</option><option>Ginger Tea</option><option>Elaichi Tea</option><option>Special Masala Tea</option><option>Normal Milk Tea</option><option>Lemon Tea</option><option>Sulaimani Tea</option><option>Vanilla Scoop</option><option>Chocolate Scoop</option><option>Strawberry Scoop</option></select>
+  <div class="form-two"><div><label for="quantity">Quantity</label><input id="quantity" name="quantity" type="number" min="1" max="20" value="1" required></div><div><label for="bookingTime">Pickup time</label><input id="bookingTime" name="bookingTime" type="datetime-local" required></div></div>
+  <label for="notes">Special request (optional)</label><textarea id="notes" name="notes" rows="2" placeholder="Less sugar, extra ginger..."></textarea>
+  <div class="total-line"><span>Estimated total</span><strong id="estimatedTotal">Select an item</strong></div>
+  <button class="btn btn-dark" type="submit">Confirm booking <span>↗</span></button><p class="form-message" id="formMessage" role="status"></p>
+</form></section>
+<section class="about-section" id="about"><div class="about-image"><img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=85" alt="Tea being poured"></div><div><span class="eyebrow">A LITTLE ABOUT US</span><h2>Small shop.<br><em>Big flavour.</em></h2><p>At bicky_nani_021, we believe a good cup of tea can turn an ordinary day around. Drop in for a familiar favourite, discover a new flavour, and stay for a scoop of something sweet.</p><a class="text-link" href="#menu">Find your favourite →</a></div></section>
+</main>
+<footer id="contact"><div><a class="brand footer-brand" href="#home">☕ bicky_nani_021</a><p>Fresh tea. Happy hearts. Sweet treats.</p></div><div><b>Visit / Contact</b><p>Phone: 7793960491</p><p>Address: hyd,telangana</p></div><div><b>Opening hours</b><p>Every day • 8:00 AM – 10:00 PM</p><p>Instagram: @bicky_nani_021</p></div><small>© 2026 bicky_nani_021 Tea & Ice Cream. Made with ☕</small></footer>
+<script src="js/app.js"></script>
+</body></html>
